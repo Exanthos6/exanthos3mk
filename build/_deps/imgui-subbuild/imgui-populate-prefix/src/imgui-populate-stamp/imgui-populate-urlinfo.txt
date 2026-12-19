@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=C:/Users/islam/AppData/Local/Temp/opencode/tools/x/cmake/cmake-4.5.2-windows-x86_64/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/download-imgui-populate.cmake;COMMAND;C:/Users/islam/AppData/Local/Temp/opencode/tools/x/cmake/cmake-4.5.2-windows-x86_64/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/verify-imgui-populate.cmake;COMMAND;C:/Users/islam/AppData/Local/Temp/opencode/tools/x/cmake/cmake-4.5.2-windows-x86_64/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/extract-imgui-populate.cmake
+source_dir=C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/_deps/imgui-src
+work_dir=C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/_deps
+url(s)=https://github.com/ocornut/imgui/archive/refs/tags/v1.91.8.zip
+hash=
+      no_extract=
+

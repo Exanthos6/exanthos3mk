@@ -1,0 +1,6 @@
+C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/CMakeFiles/imgui_lib.dir
+C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/CMakeFiles/wt_core.dir
+C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/CMakeFiles/wt_cheat.dir
+C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/CMakeFiles/wt_scan.dir
+C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/CMakeFiles/edit_cache.dir
+C:/Users/islam/Downloads/New folder (6)/warthunder-cheat/build/CMakeFiles/rebuild_cache.dir
